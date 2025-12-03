@@ -1,0 +1,24 @@
+# CMS Detector Output
+cms_output/
+*.log
+*.csv
+*.json
+
+# CMSeeK
+CMSeeK-master/
+cmseek.zip
+
+# Python
+__pycache__/
+*.pyc
+.env
+venv/
+
+#keep requirements file
+!requirements.txt
+
+# remove text
+*.txt
+
+#cmseek 
+CMSeeK-master/
